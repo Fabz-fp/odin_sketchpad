@@ -3,7 +3,7 @@ const resetBtn = document.getElementById("resetBtn");
 
 function createGrid(size) {
     container.innerHTML = "";
-    
+
     const totalSquares = size * size;
     const squareSize = 960 / size;
 
@@ -15,8 +15,16 @@ function createGrid(size) {
 
         // Paint the square when hovered
         square.addEventListener("mouseover", () => {
-            square.style.backgroundColor = "#333";
+            // Randomize background-color
+            if(!square.style.backgroundColor) {
+                const r = Math.floor(Math.random() * 256);
+                const g = Math.floor(Math.random() * 256);
+                const b = Math.floor(Math.random() * 256);
+
+                square.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
+            }      
         });
+
         container.appendChild(square);
     }   
 }
