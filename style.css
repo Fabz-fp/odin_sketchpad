@@ -14,6 +14,17 @@ h1 {
     height: 960px;
     border: 2px solid #333;
 }
+#resetBtn {
+    margin-bottom: 15px;
+    padding: 15px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+#resetBtn:hover {
+    background-color: rgb(34, 34, 116);
+    color: #eee;
+}
 .square {
     box-sizing: border-box;
     border: 1px solid #eee;
